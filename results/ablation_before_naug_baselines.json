@@ -1,0 +1,1890 @@
+{
+  "summary": {
+    "rgb": {
+      "condition": "rgb",
+      "fusion": "bottleneck",
+      "variant": "rgb",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "trainable_params": 13217802,
+      "attn_pairs_per_fusion_layer": 21025,
+      "AP50": [
+        0.42482015071123885,
+        0.008174289251625097
+      ],
+      "mean_iou": [
+        0.531832349536244,
+        0.005957106587674534
+      ],
+      "frame_acc": [
+        0.8935963535829038,
+        0.011374885228276479
+      ],
+      "recall@0.5": [
+        0.5776731674512442,
+        0.01030834004990244
+      ],
+      "false_alarm_rate": [
+        NaN,
+        NaN
+      ],
+      "by_size": {
+        "<8 px (detect only)": [
+          NaN,
+          NaN
+        ],
+        "8-13 px (recognize)": [
+          0.0,
+          0.0
+        ],
+        "13-32 px (identify)": [
+          0.4761417859577369,
+          0.009047565890508773
+        ],
+        ">=32 px": [
+          0.7747866053841103,
+          0.01348827221547874
+        ]
+      },
+      "by_size_n": {
+        "<8 px (detect only)": 0,
+        "8-13 px (recognize)": 4,
+        "13-32 px (identify)": 2934,
+        ">=32 px": 1523
+      },
+      "by_distance": {
+        "close": {
+          "AP50": [
+            0.6125139200100879,
+            0.018632487792291527
+          ],
+          "recall@0.5": [
+            0.7018002322880372,
+            0.015193351279850345
+          ],
+          "n_frames": 1148
+        },
+        "medium": {
+          "AP50": [
+            0.49186552311066084,
+            0.009965229363494695
+          ],
+          "recall@0.5": [
+            0.645400354438537,
+            0.011164244329995389
+          ],
+          "n_frames": 2069
+        },
+        "distant": {
+          "AP50": [
+            0.16948669379701609,
+            0.005723060344876543
+          ],
+          "recall@0.5": [
+            0.3504823151125402,
+            0.010189256882010462
+          ],
+          "n_frames": 1244
+        }
+      },
+      "drone_as_bird": [
+        0.0034227039361095263,
+        0.004840434326433868
+      ],
+      "bird_as_drone": [
+        0.07895917451772094,
+        0.056005335251062306
+      ]
+    },
+    "rgb+rgb": {
+      "condition": "rgb+rgb",
+      "fusion": "bottleneck",
+      "variant": "bottleneck",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "trainable_params": 26168842,
+      "attn_pairs_per_fusion_layer": 44402,
+      "AP50": [
+        0.424789850228062,
+        0.020508968693034535
+      ],
+      "mean_iou": [
+        0.5285135112373429,
+        0.005633784155491647
+      ],
+      "frame_acc": [
+        0.8669207203168199,
+        0.008332051651908505
+      ],
+      "recall@0.5": [
+        0.5668385264888292,
+        0.004211014810910942
+      ],
+      "false_alarm_rate": [
+        NaN,
+        NaN
+      ],
+      "by_size": {
+        "<8 px (detect only)": [
+          NaN,
+          NaN
+        ],
+        "8-13 px (recognize)": [
+          0.0,
+          0.0
+        ],
+        "13-32 px (identify)": [
+          0.4652351738241309,
+          0.008348635796806997
+        ],
+        ">=32 px": [
+          0.7640621580214488,
+          0.014278403528387036
+        ]
+      },
+      "by_size_n": {
+        "<8 px (detect only)": 0,
+        "8-13 px (recognize)": 4,
+        "13-32 px (identify)": 2934,
+        ">=32 px": 1523
+      },
+      "by_distance": {
+        "close": {
+          "AP50": [
+            0.6208958085838612,
+            0.04414361104997756
+          ],
+          "recall@0.5": [
+            0.7049941927990709,
+            0.006759841304775121
+          ],
+          "n_frames": 1148
+        },
+        "medium": {
+          "AP50": [
+            0.4964188140698189,
+            0.03831459383462465
+          ],
+          "recall@0.5": [
+            0.6447559207346545,
+            0.0205209387183382
+          ],
+          "n_frames": 2069
+        },
+        "distant": {
+          "AP50": [
+            0.15688830255760755,
+            0.040946159024652685
+          ],
+          "recall@0.5": [
+            0.30975348338692393,
+            0.026387573427888902
+          ],
+          "n_frames": 1244
+        }
+      },
+      "drone_as_bird": [
+        0.00038030043734550294,
+        0.0005378260362704297
+      ],
+      "bird_as_drone": [
+        0.10004486316733961,
+        0.03322904295583886
+      ]
+    },
+    "rgb+shuffled_motion": {
+      "condition": "rgb+shuffled_motion",
+      "fusion": "bottleneck",
+      "variant": "bottleneck",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "trainable_params": 26168842,
+      "attn_pairs_per_fusion_layer": 44402,
+      "AP50": [
+        0.4318360372289589,
+        0.0019407197666536696
+      ],
+      "mean_iou": [
+        0.5323045726824618,
+        0.0090198720231569
+      ],
+      "frame_acc": [
+        0.8772323096465665,
+        0.006430405730837657
+      ],
+      "recall@0.5": [
+        0.5834267354105955,
+        0.018115650121815197
+      ],
+      "false_alarm_rate": [
+        NaN,
+        NaN
+      ],
+      "by_size": {
+        "<8 px (detect only)": [
+          NaN,
+          NaN
+        ],
+        "8-13 px (recognize)": [
+          0.0,
+          0.0
+        ],
+        "13-32 px (identify)": [
+          0.4835264712565326,
+          0.028505607479419975
+        ],
+        ">=32 px": [
+          0.7774130006565988,
+          0.009301172843456253
+        ]
+      },
+      "by_size_n": {
+        "<8 px (detect only)": 0,
+        "8-13 px (recognize)": 4,
+        "13-32 px (identify)": 2934,
+        ">=32 px": 1523
+      },
+      "by_distance": {
+        "close": {
+          "AP50": [
+            0.6569720741941184,
+            0.013162498649446951
+          ],
+          "recall@0.5": [
+            0.7177700348432056,
+            0.014902006295419672
+          ],
+          "n_frames": 1148
+        },
+        "medium": {
+          "AP50": [
+            0.47894782017952725,
+            0.015922073520917495
+          ],
+          "recall@0.5": [
+            0.6375060415659739,
+            0.02340345973644608
+          ],
+          "n_frames": 2069
+        },
+        "distant": {
+          "AP50": [
+            0.17876133392800797,
+            0.010380049126335245
+          ],
+          "recall@0.5": [
+            0.3695069667738478,
+            0.019976418884904385
+          ],
+          "n_frames": 1244
+        }
+      },
+      "drone_as_bird": [
+        0.00038030043734550294,
+        0.0005378260362704297
+      ],
+      "bird_as_drone": [
+        0.0924181247196052,
+        0.04088706106797469
+      ]
+    },
+    "rgb+motion": {
+      "condition": "rgb+motion",
+      "fusion": "bottleneck",
+      "variant": "bottleneck",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "trainable_params": 26168842,
+      "attn_pairs_per_fusion_layer": 44402,
+      "AP50": [
+        0.4813176761294631,
+        0.022026102896477575
+      ],
+      "mean_iou": [
+        0.5629584738218923,
+        0.003575267375987631
+      ],
+      "frame_acc": [
+        0.8864230740491669,
+        0.016566316511388436
+      ],
+      "recall@0.5": [
+        0.6231786594933871,
+        0.01656699055539285
+      ],
+      "false_alarm_rate": [
+        NaN,
+        NaN
+      ],
+      "by_size": {
+        "<8 px (detect only)": [
+          NaN,
+          NaN
+        ],
+        "8-13 px (recognize)": [
+          0.16666666666666666,
+          0.11785113019775792
+        ],
+        "13-32 px (identify)": [
+          0.5248807089297887,
+          0.019354515523452225
+        ],
+        ">=32 px": [
+          0.8137448019260232,
+          0.011452375094726311
+        ]
+      },
+      "by_size_n": {
+        "<8 px (detect only)": 0,
+        "8-13 px (recognize)": 4,
+        "13-32 px (identify)": 2934,
+        ">=32 px": 1523
+      },
+      "by_distance": {
+        "close": {
+          "AP50": [
+            0.714766040474058,
+            0.013471282731590904
+          ],
+          "recall@0.5": [
+            0.7677119628339141,
+            0.006759841304775168
+          ],
+          "n_frames": 1148
+        },
+        "medium": {
+          "AP50": [
+            0.5220229860463029,
+            0.020903693478722504
+          ],
+          "recall@0.5": [
+            0.6747220879652005,
+            0.01812308676583148
+          ],
+          "n_frames": 2069
+        },
+        "distant": {
+          "AP50": [
+            0.23948781005992978,
+            0.024805305990118286
+          ],
+          "recall@0.5": [
+            0.4040728831725617,
+            0.028566839238644393
+          ],
+          "n_frames": 1244
+        }
+      },
+      "drone_as_bird": [
+        0.00019015021867275147,
+        0.00026891301813521487
+      ],
+      "bird_as_drone": [
+        0.05473306415432929,
+        0.021571673898916656
+      ]
+    },
+    "motion": {
+      "condition": "motion",
+      "fusion": "bottleneck",
+      "variant": "motion",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "trainable_params": 13217802,
+      "attn_pairs_per_fusion_layer": 21025,
+      "AP50": [
+        0.38078859609462073,
+        0.018195311605238747
+      ],
+      "mean_iou": [
+        0.504022395828039,
+        0.004621984957080516
+      ],
+      "frame_acc": [
+        0.8082642157961594,
+        0.012010911555808133
+      ],
+      "recall@0.5": [
+        0.5163266831054324,
+        0.015776006241227398
+      ],
+      "false_alarm_rate": [
+        NaN,
+        NaN
+      ],
+      "by_size": {
+        "<8 px (detect only)": [
+          NaN,
+          NaN
+        ],
+        "8-13 px (recognize)": [
+          0.08333333333333333,
+          0.11785113019775792
+        ],
+        "13-32 px (identify)": [
+          0.39547830038627585,
+          0.02001803583440337
+        ],
+        ">=32 px": [
+          0.7502735828408843,
+          0.021339180989338808
+        ]
+      },
+      "by_size_n": {
+        "<8 px (detect only)": 0,
+        "8-13 px (recognize)": 4,
+        "13-32 px (identify)": 2934,
+        ">=32 px": 1523
+      },
+      "by_distance": {
+        "close": {
+          "AP50": [
+            0.6374443205312902,
+            0.024141475122217766
+          ],
+          "recall@0.5": [
+            0.7288037166085947,
+            0.004735629044802583
+          ],
+          "n_frames": 1148
+        },
+        "medium": {
+          "AP50": [
+            0.4319159191082494,
+            0.035055517393286585
+          ],
+          "recall@0.5": [
+            0.5758015144192041,
+            0.02349422693603961
+          ],
+          "n_frames": 2069
+        },
+        "distant": {
+          "AP50": [
+            0.07150289226164462,
+            0.019202103690454598
+          ],
+          "recall@0.5": [
+            0.22132904608788853,
+            0.019879139325821443
+          ],
+          "n_frames": 1244
+        }
+      },
+      "drone_as_bird": [
+        0.009507510933637574,
+        0.005934393053556659
+      ],
+      "bird_as_drone": [
+        0.12113055181695827,
+        0.02664736187513235
+      ]
+    },
+    "rgb+motion/mdrop": {
+      "condition": "rgb+motion",
+      "fusion": "bottleneck",
+      "variant": "bottleneck",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "trainable_params": 26168842,
+      "attn_pairs_per_fusion_layer": 44402,
+      "AP50": [
+        0.49172992786149133,
+        0.027703048707498585
+      ],
+      "mean_iou": [
+        0.5719178321766312,
+        0.0013525128437621057
+      ],
+      "frame_acc": [
+        0.8818650526787716,
+        0.02068724232221046
+      ],
+      "recall@0.5": [
+        0.6296794440708361,
+        0.013014445823553582
+      ],
+      "false_alarm_rate": [
+        NaN,
+        NaN
+      ],
+      "by_size": {
+        "<8 px (detect only)": [
+          NaN,
+          NaN
+        ],
+        "8-13 px (recognize)": [
+          0.0,
+          0.0
+        ],
+        "13-32 px (identify)": [
+          0.5405589638718473,
+          0.01074926259715053
+        ],
+        ">=32 px": [
+          0.8030203545633618,
+          0.017716004679227883
+        ]
+      },
+      "by_size_n": {
+        "<8 px (detect only)": 0,
+        "8-13 px (recognize)": 4,
+        "13-32 px (identify)": 2934,
+        ">=32 px": 1523
+      },
+      "by_distance": {
+        "close": {
+          "AP50": [
+            0.6666302883789471,
+            0.03423996155584546
+          ],
+          "recall@0.5": [
+            0.7439024390243901,
+            0.012400787749165268
+          ],
+          "n_frames": 1148
+        },
+        "medium": {
+          "AP50": [
+            0.5608905100998206,
+            0.01432238412273324
+          ],
+          "recall@0.5": [
+            0.7003383276945385,
+            0.004101150978365684
+          ],
+          "n_frames": 2069
+        },
+        "distant": {
+          "AP50": [
+            0.24018413723957643,
+            0.03126382908112504
+          ],
+          "recall@0.5": [
+            0.4067524115755627,
+            0.030869283652550195
+          ],
+          "n_frames": 1244
+        }
+      },
+      "drone_as_bird": [
+        0.0009507510933637574,
+        0.0005378260362704297
+      ],
+      "bird_as_drone": [
+        0.08075370121130553,
+        0.025912120373609064
+      ]
+    },
+    "rgb+motion/mdrop+naug": {
+      "condition": "rgb+motion",
+      "fusion": "bottleneck",
+      "variant": "bottleneck",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "trainable_params": 26168842,
+      "attn_pairs_per_fusion_layer": 44402,
+      "AP50": [
+        0.5502113272456538,
+        0.007977231816391333
+      ],
+      "mean_iou": [
+        0.5827572063438056,
+        0.004238233108762472
+      ],
+      "frame_acc": [
+        0.8780542479264738,
+        0.015171625764305738
+      ],
+      "recall@0.5": [
+        0.665022790106852,
+        0.01350499727533585
+      ],
+      "false_alarm_rate": [
+        NaN,
+        NaN
+      ],
+      "by_size": {
+        "<8 px (detect only)": [
+          NaN,
+          NaN
+        ],
+        "8-13 px (recognize)": [
+          0.08333333333333333,
+          0.11785113019775792
+        ],
+        "13-32 px (identify)": [
+          0.5663485571461032,
+          0.014431669627994009
+        ],
+        ">=32 px": [
+          0.8566425913766688,
+          0.014879687574334485
+        ]
+      },
+      "by_size_n": {
+        "<8 px (detect only)": 0,
+        "8-13 px (recognize)": 4,
+        "13-32 px (identify)": 2934,
+        ">=32 px": 1523
+      },
+      "by_distance": {
+        "close": {
+          "AP50": [
+            0.7855699599079707,
+            0.03135836770032827
+          ],
+          "recall@0.5": [
+            0.8310104529616725,
+            0.022759486576382645
+          ],
+          "n_frames": 1148
+        },
+        "medium": {
+          "AP50": [
+            0.6143937825313649,
+            0.004835793839205751
+          ],
+          "recall@0.5": [
+            0.7240212663122282,
+            0.00792221095739921
+          ],
+          "n_frames": 2069
+        },
+        "distant": {
+          "AP50": [
+            0.24379544880484302,
+            0.01087649406416129
+          ],
+          "recall@0.5": [
+            0.4137191854233655,
+            0.017480714287567093
+          ],
+          "n_frames": 1244
+        }
+      },
+      "drone_as_bird": [
+        0.0015212017493820118,
+        0.0011721646706539222
+      ],
+      "bird_as_drone": [
+        0.10991475998205473,
+        0.0033572520294068557
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "a": "rgb+motion",
+      "b": "rgb+rgb",
+      "meaning": "H1: temporal information, not just a second stream",
+      "subset": "all",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.056527825901401096,
+      "ci95": [
+        0.018719453431977544,
+        0.10299838044756836
+      ],
+      "share_a_not_better": 0.001,
+      "n_videos": 43,
+      "n_frames": 4461,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+rgb",
+      "meaning": "H1: temporal information, not just a second stream",
+      "subset": "close",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.09387023189019683,
+      "ci95": [
+        -0.0012931187888303303,
+        0.22637139618503965
+      ],
+      "share_a_not_better": 0.026,
+      "n_videos": 11,
+      "n_frames": 1148,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+rgb",
+      "meaning": "H1: temporal information, not just a second stream",
+      "subset": "medium",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.025604171976484014,
+      "ci95": [
+        -0.009167709734780958,
+        0.06579315681475188
+      ],
+      "share_a_not_better": 0.069,
+      "n_videos": 20,
+      "n_frames": 2069,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+rgb",
+      "meaning": "H1: temporal information, not just a second stream",
+      "subset": "distant",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.08259950750232223,
+      "ci95": [
+        0.045730937219396056,
+        0.10429728508218973
+      ],
+      "share_a_not_better": 0.0,
+      "n_videos": 12,
+      "n_frames": 1244,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+rgb",
+      "meaning": "H1: temporal information, not just a second stream",
+      "subset": "class:drone",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.05660807949507268,
+      "ci95": [
+        0.010325440262376497,
+        0.09298520428111852
+      ],
+      "share_a_not_better": 0.007,
+      "n_videos": 17,
+      "n_frames": 1753,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+rgb",
+      "meaning": "H1: temporal information, not just a second stream",
+      "subset": "class:bird",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.02773814497437263,
+      "ci95": [
+        0.010229193124755545,
+        0.048286401855792464
+      ],
+      "share_a_not_better": 0.001,
+      "n_videos": 7,
+      "n_frames": 743,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+rgb",
+      "meaning": "H1: temporal information, not just a second stream",
+      "subset": "class:airplane",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.09038488146354917,
+      "ci95": [
+        0.06129770111045183,
+        0.11243055483981168
+      ],
+      "share_a_not_better": 0.0,
+      "n_videos": 9,
+      "n_frames": 937,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+rgb",
+      "meaning": "H1: temporal information, not just a second stream",
+      "subset": "class:helicopter",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.062212320232978846,
+      "ci95": [
+        -0.05098823328035312,
+        0.21109660664043517
+      ],
+      "share_a_not_better": 0.226,
+      "n_videos": 10,
+      "n_frames": 1028,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+rgb",
+      "meaning": "H1: temporal information, not just a second stream",
+      "subset": "drone/close",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.03196831011335022,
+      "ci95": [
+        0.0,
+        0.0702674791530884
+      ],
+      "share_a_not_better": 0.038,
+      "n_videos": 3,
+      "n_frames": 307,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+rgb",
+      "meaning": "H1: temporal information, not just a second stream",
+      "subset": "drone/medium",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.033479169113956875,
+      "ci95": [
+        -0.025297338319321835,
+        0.07984235244870085
+      ],
+      "share_a_not_better": 0.103,
+      "n_videos": 10,
+      "n_frames": 1032,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+rgb",
+      "meaning": "H1: temporal information, not just a second stream",
+      "subset": "drone/distant",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.12429267980287292,
+      "ci95": [
+        0.090076666001873,
+        0.14052257566138288
+      ],
+      "share_a_not_better": 0.0,
+      "n_videos": 4,
+      "n_frames": 414,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+shuffled_motion",
+      "meaning": "the motion content matters, not any second input",
+      "subset": "all",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.049481638900504166,
+      "ci95": [
+        0.01795628749803346,
+        0.0806232128210645
+      ],
+      "share_a_not_better": 0.001,
+      "n_videos": 43,
+      "n_frames": 4461,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+shuffled_motion",
+      "meaning": "the motion content matters, not any second input",
+      "subset": "close",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.0577939662799396,
+      "ci95": [
+        0.0007847584983617127,
+        0.12198898127705414
+      ],
+      "share_a_not_better": 0.019,
+      "n_videos": 11,
+      "n_frames": 1148,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+shuffled_motion",
+      "meaning": "the motion content matters, not any second input",
+      "subset": "medium",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.04307516586677568,
+      "ci95": [
+        0.0028484052856202406,
+        0.08856416368447854
+      ],
+      "share_a_not_better": 0.019,
+      "n_videos": 20,
+      "n_frames": 2069,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+shuffled_motion",
+      "meaning": "the motion content matters, not any second input",
+      "subset": "distant",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.06072647613192181,
+      "ci95": [
+        -0.008156510936778572,
+        0.11260603819606706
+      ],
+      "share_a_not_better": 0.046,
+      "n_videos": 12,
+      "n_frames": 1244,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb",
+      "meaning": "total gain from adding motion",
+      "subset": "all",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.056497525418224226,
+      "ci95": [
+        0.026539946583695715,
+        0.08791743273533176
+      ],
+      "share_a_not_better": 0.001,
+      "n_videos": 43,
+      "n_frames": 4461,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb",
+      "meaning": "total gain from adding motion",
+      "subset": "close",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.10225212046397014,
+      "ci95": [
+        0.03947532881159175,
+        0.16645396383382483
+      ],
+      "share_a_not_better": 0.0,
+      "n_videos": 11,
+      "n_frames": 1148,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb",
+      "meaning": "total gain from adding motion",
+      "subset": "medium",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.030157462935642088,
+      "ci95": [
+        -0.012598056873070468,
+        0.07523523248596259
+      ],
+      "share_a_not_better": 0.074,
+      "n_videos": 20,
+      "n_frames": 2069,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb",
+      "meaning": "total gain from adding motion",
+      "subset": "distant",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.07000111626291369,
+      "ci95": [
+        0.023302897684025808,
+        0.09928806374062611
+      ],
+      "share_a_not_better": 0.001,
+      "n_videos": 12,
+      "n_frames": 1244,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb",
+      "meaning": "total gain from adding motion",
+      "subset": "class:drone",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.04703638328827542,
+      "ci95": [
+        -0.0057720017576616866,
+        0.08963680627350015
+      ],
+      "share_a_not_better": 0.042,
+      "n_videos": 17,
+      "n_frames": 1753,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb",
+      "meaning": "total gain from adding motion",
+      "subset": "class:bird",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.02407176028727645,
+      "ci95": [
+        0.00817841985187801,
+        0.04192286688795263
+      ],
+      "share_a_not_better": 0.003,
+      "n_videos": 7,
+      "n_frames": 743,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb",
+      "meaning": "total gain from adding motion",
+      "subset": "class:airplane",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.07631805633500538,
+      "ci95": [
+        0.020540909827023918,
+        0.13006870812268118
+      ],
+      "share_a_not_better": 0.004,
+      "n_videos": 9,
+      "n_frames": 937,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb",
+      "meaning": "total gain from adding motion",
+      "subset": "class:helicopter",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.07515240182352778,
+      "ci95": [
+        -0.004369164591139984,
+        0.15651446969280197
+      ],
+      "share_a_not_better": 0.038,
+      "n_videos": 10,
+      "n_frames": 1028,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb",
+      "meaning": "total gain from adding motion",
+      "subset": "drone/close",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.046358841685484986,
+      "ci95": [
+        0.0,
+        0.1271413297385835
+      ],
+      "share_a_not_better": 0.038,
+      "n_videos": 3,
+      "n_frames": 307,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb",
+      "meaning": "total gain from adding motion",
+      "subset": "drone/medium",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.03049730052481292,
+      "ci95": [
+        -0.04243027920974608,
+        0.09092868818522751
+      ],
+      "share_a_not_better": 0.204,
+      "n_videos": 10,
+      "n_frames": 1032,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb",
+      "meaning": "total gain from adding motion",
+      "subset": "drone/distant",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.11357404183415035,
+      "ci95": [
+        0.0494712200520962,
+        0.1380371707339864
+      ],
+      "share_a_not_better": 0.0,
+      "n_videos": 4,
+      "n_frames": 414,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+rgb",
+      "b": "rgb",
+      "meaning": "effect of a second stream alone",
+      "subset": "all",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": -3.0300483176870507e-05,
+      "ci95": [
+        -0.033608834739127624,
+        0.029826221594740437
+      ],
+      "share_a_not_better": 0.498,
+      "n_videos": 43,
+      "n_frames": 4461,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+rgb",
+      "b": "rgb",
+      "meaning": "effect of a second stream alone",
+      "subset": "close",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.00838188857377331,
+      "ci95": [
+        -0.0773476703837907,
+        0.06747811214152852
+      ],
+      "share_a_not_better": 0.381,
+      "n_videos": 11,
+      "n_frames": 1148,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+rgb",
+      "b": "rgb",
+      "meaning": "effect of a second stream alone",
+      "subset": "medium",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.004553290959158074,
+      "ci95": [
+        -0.03264659084612789,
+        0.0417919980768638
+      ],
+      "share_a_not_better": 0.428,
+      "n_videos": 20,
+      "n_frames": 2069,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+rgb",
+      "b": "rgb",
+      "meaning": "effect of a second stream alone",
+      "subset": "distant",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": -0.012598391239408535,
+      "ci95": [
+        -0.04137741277837896,
+        0.008219868524345648
+      ],
+      "share_a_not_better": 0.863,
+      "n_videos": 12,
+      "n_frames": 1244,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+shuffled_motion",
+      "b": "rgb",
+      "meaning": "effect of an uninformative second input",
+      "subset": "all",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.00701588651772006,
+      "ci95": [
+        -0.028040031682077443,
+        0.043152261202868865
+      ],
+      "share_a_not_better": 0.339,
+      "n_videos": 43,
+      "n_frames": 4461,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+shuffled_motion",
+      "b": "rgb",
+      "meaning": "effect of an uninformative second input",
+      "subset": "close",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.04445815418403054,
+      "ci95": [
+        -0.005845846287909184,
+        0.08724881558061881
+      ],
+      "share_a_not_better": 0.042,
+      "n_videos": 11,
+      "n_frames": 1148,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+shuffled_motion",
+      "b": "rgb",
+      "meaning": "effect of an uninformative second input",
+      "subset": "medium",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": -0.01291770293113359,
+      "ci95": [
+        -0.06537779773799418,
+        0.038295372454839806
+      ],
+      "share_a_not_better": 0.695,
+      "n_videos": 20,
+      "n_frames": 2069,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+shuffled_motion",
+      "b": "rgb",
+      "meaning": "effect of an uninformative second input",
+      "subset": "distant",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.009274640130991885,
+      "ci95": [
+        -0.03491619189470931,
+        0.06693770517475803
+      ],
+      "share_a_not_better": 0.301,
+      "n_videos": 12,
+      "n_frames": 1244,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop",
+      "b": "rgb+motion",
+      "meaning": "modality dropout vs none (cost on clean data)",
+      "subset": "all",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.010412251732028255,
+      "ci95": [
+        -0.025327617857538905,
+        0.04287610662046496
+      ],
+      "share_a_not_better": 0.269,
+      "n_videos": 43,
+      "n_frames": 4461,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop",
+      "b": "rgb+motion",
+      "meaning": "modality dropout vs none (cost on clean data)",
+      "subset": "close",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": -0.048135752095110895,
+      "ci95": [
+        -0.15227994198187605,
+        0.036775176392956875
+      ],
+      "share_a_not_better": 0.794,
+      "n_videos": 11,
+      "n_frames": 1148,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop",
+      "b": "rgb+motion",
+      "meaning": "modality dropout vs none (cost on clean data)",
+      "subset": "medium",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.03886752405351768,
+      "ci95": [
+        0.003699621205419493,
+        0.06955367856724545
+      ],
+      "share_a_not_better": 0.019,
+      "n_videos": 20,
+      "n_frames": 2069,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop",
+      "b": "rgb+motion",
+      "meaning": "modality dropout vs none (cost on clean data)",
+      "subset": "distant",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.0006963271796466552,
+      "ci95": [
+        -0.0360783625760869,
+        0.04541985862784623
+      ],
+      "share_a_not_better": 0.455,
+      "n_videos": 12,
+      "n_frames": 1244,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop",
+      "b": "rgb+rgb",
+      "meaning": "H1 still holds with modality dropout",
+      "subset": "all",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.06694007763342935,
+      "ci95": [
+        0.04230016408758652,
+        0.0964065342656392
+      ],
+      "share_a_not_better": 0.0,
+      "n_videos": 43,
+      "n_frames": 4461,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop",
+      "b": "rgb+rgb",
+      "meaning": "H1 still holds with modality dropout",
+      "subset": "close",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.045734479795085936,
+      "ci95": [
+        0.00956150509530494,
+        0.08733840097128169
+      ],
+      "share_a_not_better": 0.009,
+      "n_videos": 11,
+      "n_frames": 1148,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop",
+      "b": "rgb+rgb",
+      "meaning": "H1 still holds with modality dropout",
+      "subset": "medium",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.06447169603000169,
+      "ci95": [
+        0.02761549512053889,
+        0.10255705843857613
+      ],
+      "share_a_not_better": 0.0,
+      "n_videos": 20,
+      "n_frames": 2069,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop",
+      "b": "rgb+rgb",
+      "meaning": "H1 still holds with modality dropout",
+      "subset": "distant",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.08329583468196888,
+      "ci95": [
+        0.0419767905397259,
+        0.1302998787402845
+      ],
+      "share_a_not_better": 0.0,
+      "n_videos": 12,
+      "n_frames": 1244,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop+naug",
+      "b": "rgb+motion/mdrop",
+      "meaning": "noise augmentation on top of dropout (cost on clean data)",
+      "subset": "all",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.05848139938416247,
+      "ci95": [
+        0.02448661444076662,
+        0.08952970392367497
+      ],
+      "share_a_not_better": 0.0,
+      "n_videos": 43,
+      "n_frames": 4461,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop+naug",
+      "b": "rgb+motion/mdrop",
+      "meaning": "noise augmentation on top of dropout (cost on clean data)",
+      "subset": "close",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.11893967152902363,
+      "ci95": [
+        0.04240452317348348,
+        0.19357742980815723
+      ],
+      "share_a_not_better": 0.001,
+      "n_videos": 11,
+      "n_frames": 1148,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop+naug",
+      "b": "rgb+motion/mdrop",
+      "meaning": "noise augmentation on top of dropout (cost on clean data)",
+      "subset": "medium",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.05350327243154429,
+      "ci95": [
+        0.0142133539731383,
+        0.08657441354499318
+      ],
+      "share_a_not_better": 0.001,
+      "n_videos": 20,
+      "n_frames": 2069,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop+naug",
+      "b": "rgb+motion/mdrop",
+      "meaning": "noise augmentation on top of dropout (cost on clean data)",
+      "subset": "distant",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.0036113115652665895,
+      "ci95": [
+        -0.050142333996951956,
+        0.05476324016723449
+      ],
+      "share_a_not_better": 0.456,
+      "n_videos": 12,
+      "n_frames": 1244,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop+naug",
+      "b": "rgb+rgb",
+      "meaning": "H1 still holds with dropout + noise augmentation",
+      "subset": "all",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.12542147701759182,
+      "ci95": [
+        0.08005924326583863,
+        0.1698136025696021
+      ],
+      "share_a_not_better": 0.0,
+      "n_videos": 43,
+      "n_frames": 4461,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop+naug",
+      "b": "rgb+rgb",
+      "meaning": "H1 still holds with dropout + noise augmentation",
+      "subset": "close",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.16467415132410956,
+      "ci95": [
+        0.07253032872884901,
+        0.25572573320088116
+      ],
+      "share_a_not_better": 0.0,
+      "n_videos": 11,
+      "n_frames": 1148,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop+naug",
+      "b": "rgb+rgb",
+      "meaning": "H1 still holds with dropout + noise augmentation",
+      "subset": "medium",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.11797496846154598,
+      "ci95": [
+        0.06421779175258854,
+        0.16345273340406538
+      ],
+      "share_a_not_better": 0.0,
+      "n_videos": 20,
+      "n_frames": 2069,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion/mdrop+naug",
+      "b": "rgb+rgb",
+      "meaning": "H1 still holds with dropout + noise augmentation",
+      "subset": "distant",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": 0.08690714624723547,
+      "ci95": [
+        0.008940801829636772,
+        0.1780678542988019
+      ],
+      "share_a_not_better": 0.01,
+      "n_videos": 12,
+      "n_frames": 1244,
+      "n_boot": 1000
+    }
+  ],
+  "confusion_comparisons": [
+    {
+      "a": "rgb+motion",
+      "b": "rgb+rgb",
+      "confusion": "drone\u2192bird",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": -0.00019015021867275147,
+      "rate_a": 0.00019015021867275147,
+      "rate_b": 0.00038030043734550294,
+      "ci95": [
+        -0.000574052812858783,
+        0.0
+      ],
+      "share_a_not_lower": 0.332,
+      "n_videos": 17,
+      "n_frames": 1753,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+rgb",
+      "confusion": "bird\u2192drone",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": -0.04531179901301032,
+      "rate_a": 0.05473306415432929,
+      "rate_b": 0.10004486316733961,
+      "ci95": [
+        -0.1385459533607682,
+        0.0
+      ],
+      "share_a_not_lower": 0.319,
+      "n_videos": 7,
+      "n_frames": 743,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+shuffled_motion",
+      "confusion": "drone\u2192bird",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": -0.00019015021867275147,
+      "rate_a": 0.00019015021867275147,
+      "rate_b": 0.00038030043734550294,
+      "ci95": [
+        -0.000574052812858783,
+        0.0
+      ],
+      "share_a_not_lower": 0.332,
+      "n_videos": 17,
+      "n_frames": 1753,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb+shuffled_motion",
+      "confusion": "bird\u2192drone",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": -0.03768506056527592,
+      "rate_a": 0.05473306415432929,
+      "rate_b": 0.09241812471960521,
+      "ci95": [
+        -0.1152263374485597,
+        0.0
+      ],
+      "share_a_not_lower": 0.319,
+      "n_videos": 7,
+      "n_frames": 743,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb",
+      "confusion": "drone\u2192bird",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": -0.0032325537174367753,
+      "rate_a": 0.00019015021867275147,
+      "rate_b": 0.0034227039361095267,
+      "ci95": [
+        -0.009758897818599312,
+        0.0
+      ],
+      "share_a_not_lower": 0.332,
+      "n_videos": 17,
+      "n_frames": 1753,
+      "n_boot": 1000
+    },
+    {
+      "a": "rgb+motion",
+      "b": "rgb",
+      "confusion": "bird\u2192drone",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "diff": -0.024226110363391652,
+      "rate_a": 0.05473306415432929,
+      "rate_b": 0.07895917451772094,
+      "ci95": [
+        -0.07407407407407407,
+        0.0
+      ],
+      "share_a_not_lower": 0.319,
+      "n_videos": 7,
+      "n_frames": 743,
+      "n_boot": 1000
+    }
+  ],
+  "config": {
+    "cache": "cache/dvb_384",
+    "conditions": [
+      "rgb",
+      "rgb+rgb",
+      "rgb+shuffled_motion",
+      "rgb+motion",
+      "motion"
+    ],
+    "fusion": "bottleneck",
+    "fusion_compare": false,
+    "mdrop": 0.25,
+    "naug": 0.5,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "epochs": 20,
+    "batch": 64,
+    "layers": 4,
+    "fusion_start": 2,
+    "bottleneck": 4,
+    "dim": 512,
+    "heads": 8,
+    "n_boot": 1000,
+    "runs": "runs",
+    "results": "results",
+    "fresh": false,
+    "device": "auto",
+    "no_amp": false
+  },
+  "split_id": "9733fdf0d22a",
+  "split_method": {
+    "type": "stratified class x distance",
+    "seed": 0,
+    "val_frac": 0.15,
+    "test_frac": 0.15
+  },
+  "cache_meta": {
+    "img_size": 384,
+    "n_tokens": 144,
+    "classes": [
+      "drone",
+      "bird",
+      "airplane",
+      "helicopter"
+    ],
+    "stride": 3,
+    "neg_keep": 0.3,
+    "pretrained": true
+  },
+  "pack_every": 1,
+  "split_frames": {
+    "train": 20729,
+    "val": 4345,
+    "test": 4461
+  },
+  "split_videos": {
+    "train": 200,
+    "val": 42,
+    "test": 43
+  }
+}

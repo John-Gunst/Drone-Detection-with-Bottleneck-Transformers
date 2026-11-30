@@ -1,0 +1,10 @@
+numpy
+opencv-python
+pytest
+python-pptx
+mat-io
+matplotlib
+pandas
+jupyter
+# torch + torchvision: install the ROCm build, see README
+openpyxl
