@@ -55,7 +55,7 @@ pack_cache.py                 per-video cache -> memory-mapped files per split
 run_ablation.py       step 2  the 5 conditions, N seeds, same recipe, paired bootstrap; resumable
 noise_ablation.py     step 3  Gaussian noise on one modality at test time, re-score all models
 demo.py               step 4  side-by-side video: RGB + box | motion map
-fill_deck_results.py  step 5  writes results/*.json into the results tables of the slide deck
+build_deck.py         step 5  builds the result slides and tables of the deck from results/*.json
 tests/                fusion-block checks (shapes, bottleneck-only path, overfit one batch)
 make_synthetic.py     tiny fake dataset for smoke tests only
 MBT_pipeline.ipynb    the same steps as a notebook
@@ -97,7 +97,7 @@ python run_ablation.py --cache cache/dvb_384 --seeds 0 1 2 --epochs 20   # re-ru
 python noise_ablation.py --cache cache/dvb_384 --annotations ~/data/dvb/annotations
 python demo.py --video ~/Downloads/00_02_45_to_00_03_10_cut.mpg \
     --checkpoint runs/rgb+motion_seed0.pt --out ~/Downloads/mbt_demo.mp4
-python fill_deck_results.py --deck MBT_Slides_of_DOOM.pptx --results results --out MBT_with_results.pptx
+python build_deck.py --deck MBT_Slides_of_DOOM.pptx --results results --out MBT_updated.pptx
 ```
 
 **Check the labels first.** The label-check demo above needs no checkpoint. Confirm the green ground-truth box sits on the drone. If it lags
@@ -180,6 +180,6 @@ reported as n/a (it needs at least 50 empty frames). AP50 here effectively measu
 - The Svanström IR videos are NOT recorded alongside the visible ones (same-numbered
   IR/V clips mostly have different distance classes), so RGB + thermal fusion is not
   possible on this dataset without finding matching clips by hand.
-- Deck: `fill_deck_results.py` fills rows named like the conditions (`RGB only`,
-  `RGB + RGB`, `RGB + shuffled motion`, `RGB + motion`, `Motion only`). Add rows for
-  the two controls to `tbl_ablation`; `Bottleneck (MBT)` maps to `rgb+motion`.
+- Deck: `build_deck.py` writes the tables `tbl_ablation`, `tbl_noise` and `tbl_size` with one
+  row per condition (`RGB only`, `RGB + RGB`, `RGB + shuffled motion`, `RGB + motion`,
+  `Motion only`); `Bottleneck (MBT)` is `rgb+motion`.

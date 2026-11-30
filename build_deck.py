@@ -3,7 +3,6 @@ results, credibility and impact slides. Numbers come from results/*.json and the
 cache, so re-running after new results rebuilds the same deck with new numbers.
 
     python build_deck.py --deck ../MBT_Slides_of_DOOM.pptx --out MBT_updated.pptx
-    python fill_deck_results.py --deck MBT_updated.pptx --results results --out ../MBT_with_results.pptx
 """
 import argparse
 import copy
@@ -533,7 +532,7 @@ def slide_pipeline(prs):
              ("run_ablation.py", "5 conditions × 3 seeds, paired bootstrap", "~5 h, resumable"),
              ("noise_ablation.py", "noise on one input at test time, re-score", "~50 min"),
              ("demo.py", "side-by-side RGB | motion video", "28 fps"),
-             ("fill_deck_results.py", "results/*.json → tables in this deck", "seconds")]
+             ("build_deck.py", "results/*.json → result slides and tables", "seconds")]
     for i, (name, what, cost) in enumerate(steps):
         y = 1.95 + i * 0.8
         num(s, 0.92, y + 0.08, i + 1, NAVY if i != 2 else ORANGE, d=0.5)
@@ -556,7 +555,7 @@ def slide_pipeline(prs):
              "training uses about 1 GB of RAM however large the dataset. run_ablation trains every "
              "condition and seed with the same recipe, saves after every run so a crash loses at most one "
              "run, and then does the paired bootstrap. The noise ablation and demo reuse the trained "
-             "checkpoints. Finally fill_deck_results writes the numbers into this deck.")
+             "checkpoints. Finally build_deck writes the numbers into this deck.")
     return s
 
 

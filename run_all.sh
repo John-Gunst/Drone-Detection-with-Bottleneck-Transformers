@@ -77,9 +77,8 @@ python demo.py --video "$DEMO_VIDEO" --checkpoint runs/rgb+motion_seed0.pt \
 
 echo "== 7/7 write results into the deck"
 if [ -f "$DECK" ]; then
-  python build_deck.py --deck "$DECK" --out MBT_updated.pptx   # data/program/results/impact slides
-  python fill_deck_results.py --deck MBT_updated.pptx --results results --out MBT_with_results.pptx
+  python build_deck.py --deck "$DECK" --out MBT_updated.pptx --results results   # data/program/results/impact slides + tables
 else
-  echo "Deck not found at $DECK; copy it here and run fill_deck_results.py yourself."
+  echo "Deck not found at $DECK; copy it here and run build_deck.py yourself."
 fi
-echo "Done: results/, out/mbt_demo.mp4, MBT_with_results.pptx"
+echo "Done: results/, out/mbt_demo.mp4, MBT_updated.pptx"
